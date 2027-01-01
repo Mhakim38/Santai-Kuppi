@@ -325,6 +325,7 @@ html.try-open { overflow: hidden; }
 
 /* ---------- list ---------- */
 .list { padding: 96px var(--gutter) 120px; position: relative; z-index: 1; max-width: 860px; }
+.memories { padding-top: 0; }
 .plain { list-style: none; margin: 28px 0 0; padding: 0; }
 .plain > li {
   position: relative; display: grid; grid-template-columns: 36px 1fr; gap: 2px 12px; padding: 16px 0;
